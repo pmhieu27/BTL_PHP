@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-Content \"c:/xampp/htdocs/QLBA/api/config.php\")",
+      "Bash(php -r ' *)"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+runtime: custom
+env: flex
+
+env_variables:
+  DB_HOST: "your-cloudsql-instance-ip"
+  DB_NAME: "meal_db"
+  DB_USER: "root"
+  DB_PASS: "your-secure-password"
+  API_BASE_URL: "https://api.yourdomain.com"
+  APP_ENV: "production"
+  APP_DEBUG: "false"
+
+handlers:
+- url: /.*
+  script: auto

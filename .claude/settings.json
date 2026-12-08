@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php -r ' *)",
+      "Bash(curl -s --connect-timeout 2 http://127.0.0.1:8001/health)",
+      "Bash(curl -s --max-time 3 http://127.0.0.1:8001/health)",
+      "Bash(\".venv/Scripts/python.exe\" -c \"import face_recognition; print\\('OK face_recognition', face_recognition.__version__\\)\")",
+      "Bash(\".venv/Scripts/pip.exe\" install *)",
+      "Bash(\".venv/Scripts/pip.exe\" list *)",
+      "Bash(\".venv/Scripts/python.exe\" scripts/face_embedding_server.py --image assets/uploads/faces/u1/face_0.jpg)",
+      "Bash(dir assets\\\\uploads\\\\faces /s /b)",
+      "Bash(\".venv/Scripts/python.exe\" scripts/face_embedding_server.py --image \"c:/xampp/htdocs/QLBA/assets/uploads/faces/u1/reg_20260520_125750_61dc1581.jpg\")",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(\".venv/Scripts/python.exe\" scripts/face_embedding_server.py --image \"c:/xampp/htdocs/QLBA/assets/uploads/faces/u4/reg_20260524_021814_e69370a3.jpg\")",
+      "Bash(\"c:/xampp/php/php.exe\" api/regen_face_embeddings.php)",
+      "Bash(c:/xampp/php/php.exe -r ' *)",
+      "Bash(grep -v \"^\\\\./$\")",
+      "Bash(certutil -hashfile admin_dashboard.disk.html MD5)",
+      "Bash(Get-ChildItem -Recurse -Force)",
+      "Bash(Select-Object -First 100)",
+      "Bash(grep -v \"//\")",
+      "Bash(\"c:\\\\xampp\\\\mysql\\\\bin\\\\mysql.exe\" -u root meal_db -e \"DELETE FROM user_face_data WHERE user_id = 4;\")",
+      "Bash(php -r 'require_once '\\\\''c:/xampp/htdocs/QLBA/api/config.php'\\\\''; $r=$conn->query\\('\\\\''SHOW COLUMNS FROM users LIKE \"full_name\"'\\\\''\\); echo $r->fetch\\(\\) ? '\\\\''HAS full_name'\\\\'' : '\\\\''NO full_name - only name'\\\\''; ')"
+    ]
+  }
+}
